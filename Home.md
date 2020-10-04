@@ -9,7 +9,7 @@ Results
 Using our new methods, became pretty obviously that the 2017 the percents of returns was much higher respect to 2018.
 Moreover the refactoring code allowed us to clean better the data from our first code due to the presence of more variant like the startingPrices, EndingPrices and the Ticker volumes.
 As we can see in the pics the total results are the same in both analysis, but with our new method we have a much better understanting of the real trend, in much shorter time.
-
+https://github.com/valeria100719/stock-analysis/blob/master/Resources/VBA_Challenge2017.png
 
 
 Summary
